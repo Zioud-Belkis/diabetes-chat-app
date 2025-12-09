@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>مشروع السكّر — المساعد</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body dir="rtl">
+  <div class="container">
+    <h1>مساعد السكّر</h1>
+
+    <div id="main-menu" class="card center">
+      <button class="big-btn" id="btn-tips">Tips</button>
+      <button class="big-btn" id="btn-test">Test</button>
+      <button class="big-btn" id="btn-chat"> Chat</button>
+    </div>
+
+    <!-- Tips view -->
+    <div id="tips-view" class="card hidden">
+      <h2>Tips</h2>
+      <div class="tabs">
+        <button class="tab-btn" data-type="patient">If sick</button>
+        <button class="tab-btn" data-type="hereditary">If it is hereditary</button>
+        <button class="tab-btn" data-type="healthy">If he is not sick</button>
+      </div>
+      <ul id="tips-list"></ul>
+      <button class="back-btn" id="back-from-tips">Back</button>
+    </div>
+
+    <!-- Test view -->
+    <div id="test-view" class="card hidden">
+      <h2>Test</h2>
+      <form id="test-form">
+        <label>Age: <input name="age" type="number" min="0" max="120" required></label>
+        <label>BMI (Body Mass Index): <input name="bmi" step="0.1" type="number" min="0" required></label>
+        <label> The family originates from sugar 
+          <select name="familyHistory">
+            <option value="false">No</option>
+            <option value="true">Yes</option>
+          </select>
+        </label>
+        <label><input name="polyuria" type="checkbox">Frequent urination</label>
+        <label><input name="polydipsia" type="checkbox"> Excessive thirst</label>
+        <label><input name="fatigue" type="checkbox">  Unusual fatigue</label>
+        <label>Physical activity:
+          <select name="physicalActivity">
+            <option value="high">High</option>
+            <option value="moderate" selected>Middle</option>
+            <option value="low">Little</option>
+          </select>
+        </label>
+        <label><input name="hypertension" type="checkbox"> High blood pressure </label>
+        <button type="submit" class="action-btn">Send the test</button>
+      </form>
+
+      <div id="test-result" class="result-box hidden">
+        <h3>Result</h3>
+        <p id="result-text"></p>
+        <p id="result-percent"></p>
+        <p id="result-note"></p>
+      </div>
+
+      <button class="back-btn" id="back-from-test">Back</button>
+    </div>
+
+    <!-- Chat view -->
+    <div id="chat-view" class="card hidden">
+      <h2> Chat </h2>
+      <div id="chat-box" class="chat-box"></div>
+      <form id="chat-form">
+        <input id="chat-input" autocomplete="off" placeholder="Write your massage..." />
+        <button type="submit">Send</button>
+      </form>
+      <button class="back-btn" id="back-from-chat">Back</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

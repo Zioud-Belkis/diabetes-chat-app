@@ -1,0 +1,9 @@
+.frame {
+  background-color: rgb(241, 237, 237); /* خلفية بيضاء */
+  padding: 75px;
+  border-radius: 15px; /* حواف مستديرة */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* ظل جميل */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
